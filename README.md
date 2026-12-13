@@ -25,7 +25,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/hostdeck.svg" alt="HostDeck: self-hosted game server manager" width="100%">
+  <a href="https://github.com/SAIFontop/HostDeck"><img src="assets/hostdeck.svg" alt="HostDeck: self-hosted game server manager" width="100%"></a>
 </p>
 
 <br>
